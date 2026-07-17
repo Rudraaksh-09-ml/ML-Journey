@@ -2,11 +2,11 @@
 
 
 
-# what's in the noteboook ? 
+### what's in the noteboook ? 
 
-Just Trying to understand Linear TRegression using a single variable 
-PLotting basic lineplot with 2 data points 
-
+- Understanding Linear Regression with a single variable
+- Plotting a basic line plot using 2 data points
+- Understanding training examples and basic model representation
 
 # Data Stack Used :
 a. Numpy
@@ -15,5 +15,5 @@ c. Matplotlib
 d. Seaborn
 
 
-# Author   : Rudraaksh
+**Author:** Rudraaksh
 # Notebbok :  ML_class_1.ipynb

@@ -15,7 +15,7 @@
 
 ### Notebook
 
-`ML_class10.ipynb`
+`ML_class12.ipynb`
 
 ---
 
